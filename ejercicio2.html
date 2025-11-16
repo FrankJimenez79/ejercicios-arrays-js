@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ejercicios de Arrays</title>
+    <meta name="description" content="Ejercicios de Arrays" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta property="og:title" content="" />
+    <meta property="og:type" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon.png" />
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#fafafa" />
+    <script>
+      /* Ejercicio 2
+
+      Dado un array de datos aleatorios, crear una función llamada 
+      porTipos que devuelve un objeto con claves por tipo de dato y 
+      clasifique los valores del array pasado como parámetro segun su tipo
+
+      Pista: usar typeof para determinar el tipo*/
+
+      const datosAleatorios = [
+        "Paisa",
+        66,
+        "Qué tal estás",
+        {},
+        { name: "Bienve" },
+        [1, 2, 3],
+        ["Hola que tal"],
+        true,
+      ];
+
+      function porTipos(arr) {
+        return {
+          string: arr.filter((datos) => typeof datos === "string"),
+          number: arr.filter((datos) => typeof datos === "number"),
+          object: arr.filter((datos) => typeof datos === "object"),
+        };
+      }
+
+      console.log(porTipos(datosAleatorios));
+    </script>
+  </head>
+
+  <body>
+    <h2>Ejercicio 2</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html">Volver atras</a></li>
+      </ul>
+    </nav>
+  </body>
+</html>

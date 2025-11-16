@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ejercicios de Arrays</title>
+    <meta name="description" content="Ejercicios de Arrays" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta property="og:title" content="" />
+    <meta property="og:type" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon.png" />
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#fafafa" />
+    <script>
+      /* Ejercicio 3
+
+      Dado el array de alumnos, crear una función getFullStackStudents a la que se lo 
+      pasamos como parámetro y nos devuelva únicamente a los alumnos que pertenezcan a 
+      la formación Full Stack
+
+      Pista: usar filter
+
+      */
+
+      const alumnos = [
+        {
+          id: 1,
+          nombre: "Zamora",
+          edad: 15,
+          master: "FullStack",
+        },
+        {
+          id: 2,
+          nombre: "Jose Luís",
+          edad: 22,
+          master: "BlockChain",
+        },
+        {
+          id: 3,
+          nombre: "Lucía",
+          edad: 19,
+          master: "IA",
+        },
+        {
+          id: 4,
+          nombre: "Felipe",
+          edad: 49,
+          master: "FullStack",
+        },
+        {
+          id: 5,
+          nombre: "María",
+          edad: 17,
+          master: "IA",
+        },
+        {
+          id: 6,
+          nombre: "Cecilia",
+          edad: 16,
+          master: "FullStack",
+        },
+        {
+          id: 7,
+          nombre: "Cecilia",
+          edad: 16,
+          master: "BlockChain",
+        },
+      ];
+
+      function getFullStackStudents(arr) {
+        return arr.filter((user) => user.master === "FullStack");
+      }
+
+      console.log(getFullStackStudents(alumnos));
+    </script>
+  </head>
+
+  <body>
+    <h2>Ejercicio 3</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html">Volver atras</a></li>
+      </ul>
+    </nav>
+  </body>
+</html>

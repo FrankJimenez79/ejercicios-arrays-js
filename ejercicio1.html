@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ejercicios de Arrays</title>
+    <meta name="description" content="Ejercicios de Arrays" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta property="og:title" content="" />
+    <meta property="og:type" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon.png" />
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#fafafa" />
+    <script>
+      /* Ejercicio 1
+
+      Dado un array de números, crear una función vAbsoluto que reciba 
+      un array y que devuelve un array con los valores absolutos de los 
+      números del array que se pasa como parámetro
+
+      Pista: usar Math.abs
+
+      */
+
+      function vAbsoluto(arr) {
+        return arr.map((number) => Math.abs(number));
+      }
+      console.log(vAbsoluto([5, 4.4, -2, -8, 5]));
+      miNuevoArray = vAbsoluto([-4, 2, 8.8, 5, -6]);
+      console.log(miNuevoArray);
+    </script>
+  </head>
+
+  <body>
+    <h2>Ejercicio 1</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html">Volver atras</a></li>
+      </ul>
+    </nav>
+  </body>
+</html>
