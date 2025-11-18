@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ejercicios de Arrays</title>
+    <meta name="description" content="Ejercicios de Arrays" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta property="og:title" content="" />
+    <meta property="og:type" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon.png" />
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#fafafa" />
+    <script>
+      /* Ejercicio 4
+
+      Dado el array de alumnos, crear una función llamada nStudentFullStack
+      que nos devuelva el número de usuarios que pertenecen a dicha formación.
+      De igual manera para el resto de las formaciones
+
+      Pista: usar reduce o filter (más eficiente reduce)
+
+      */
+
+      const alumnos = [
+        {
+          id: 1,
+          nombre: "Zamora",
+          edad: 15,
+          master: "FullStack",
+        },
+        {
+          id: 2,
+          nombre: "Jose Luís",
+          edad: 22,
+          master: "BlockChain",
+        },
+        {
+          id: 3,
+          nombre: "Lucía",
+          edad: 19,
+          master: "IA",
+        },
+        {
+          id: 4,
+          nombre: "Felipe",
+          edad: 49,
+          master: "FullStack",
+        },
+        {
+          id: 5,
+          nombre: "María",
+          edad: 17,
+          master: "IA",
+        },
+        {
+          id: 6,
+          nombre: "Cecilia",
+          edad: 16,
+          master: "FullStack",
+        },
+        {
+          id: 7,
+          nombre: "Cecilia",
+          edad: 16,
+          master: "BlockChain",
+        },
+      ];
+
+      function nStudentFullStack(arr) {
+        return {
+          fullstack: arr.filter((student) => student.master === "FullStack")
+            .length,
+          blockChain: arr.filter((student) => student.master === "BlockChain")
+            .length,
+          ia: arr.filter((student) => student.master === "IA").length,
+        };
+      }
+
+      /* Solución con reduce */
+
+      function nStudentMaster(arr) {
+        return arr.reduce((acumulador, student) => {
+          let master = student.master;
+          if (acumulador[master] != undefined) {
+            acumulador[master] = acumulador[master] + 1;
+          } else {
+            acumulador[master] = 1;
+          }
+          return acumulador;
+        }, {});
+      }
+
+      console.log(nStudentFullStack(alumnos));
+    </script>
+  </head>
+
+  <body>
+    <h2>Ejercicio 4</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html">Volver atras</a></li>
+      </ul>
+    </nav>
+  </body>
+</html>
